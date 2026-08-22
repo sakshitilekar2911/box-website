@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="boxmodel">
+        <h1>The CSS Box Model Explained</h1>
+        <br>
+        <hr>
+        <br>
+        <h3>Anatomy of an Element Box</h3>
+        <br>
+        <hr>
+        <p>Every element on a page is a rectangular box. This diagram shows its layers.</p>
+        <br>
+        <p class="box"><span>margin</span>
+             
+         </p>
+        <br>
+        <br>
+
+        <h2>Box-Sizing: content-box vs. border-box</h2>
+        <br>
+        <hr>
+        <br>
+        <p>
+            Both boxes below are given the exact same styles: width: 100%, padding: 20px, and border: 5px. Observe how
+            they behave differently inside their parent container.
+
+        </p>
+        <br>
+
+        <br>
+        <div class="size">
+           <div class="box-sizing" style="color: white;">box-sizing: content-box (Default)
+                <br>
+                The width and height apply only to the content area.
+                <br>
+                Total Width: 100% (width) + 40px (padding) + 10px (border). This makes it overflow its parent!
+                <br>
+            </div>
+            <br>
+
+            <div class="box-sizing2" style="color: white;">box-sizing: border-box
+                <br>
+                (Intuitive)
+                <br>
+                The width and height include the content, padding, AND border. <br>
+
+                Total Width: 100%. The padding and border are subtracted from the content area, so it fits perfectly.
+                <br>
+            </div>
+            <br>
+
+        </div>
+        <br>
+        <p class="color">
+            <b>Key Takeaway:</b> Using box-sizing: border-box; makes creating layouts much more predictable because the element's final size is the same as the width/height you define.
+        </p>
+    </div>
+</body>
+
+</html>
